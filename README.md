@@ -1,2 +1,25 @@
-# Daily_Learning_progress
-My day wise learning progress, concepts, coding practices and projects
+
+# Daily Learning Progress
+
+**Name:** Your Name
+
+**Goal:** To improve my technical skills and become placement-ready.
+
+## Learning Updates
+
+### Day 01
+- Topics Learned:
+- Practical Work:
+- Problems Solved:
+- Key Takeaways:
+
+### Day 02
+- Topics Learned:
+- Practical Work:
+- Problems Solved:
+- Key Takeaways:
+
+## Weekly Summary
+- Skills improved:
+- Topics completed:
+- Areas to improve:
