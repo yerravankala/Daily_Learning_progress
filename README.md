@@ -1,7 +1,7 @@
 
 # Daily Learning Progress
 
-**Name:** Your Name
+**Name:** Yerravankala VishnuVardhan Reddy 
 
 **Goal:** To improve my technical skills and become placement-ready.
 
