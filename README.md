@@ -3,23 +3,5 @@
 
 **Name:** Yerravankala VishnuVardhan Reddy 
 
-**Goal:** To improve my technical skills and become placement-ready.
+**Goal:** learning golang with basics
 
-## Learning Updates
-
-### Day 01
-- Topics Learned:
-- Practical Work:
-- Problems Solved:
-- Key Takeaways:
-
-### Day 02
-- Topics Learned:
-- Practical Work:
-- Problems Solved:
-- Key Takeaways:
-
-## Weekly Summary
-- Skills improved:
-- Topics completed:
-- Areas to improve:
